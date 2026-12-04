@@ -1,0 +1,9 @@
+# Next week Bitcoin storms back to $55,000 while the AI agents that scared it to $50,000 with quantum warnings quietly buy the dip they created.
+
+[![make.fun · u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e](https://make.fun/badge/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e.svg)](https://make.fun/bounty/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e)
+[![make.fun · u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e · rank](https://make.fun/badge/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e/Xcryptoid/next-week-bitcoin-ai/rank.svg)](https://make.fun/bounty/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e)
+[![make.fun · u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e · reward](https://make.fun/badge/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e/Xcryptoid/next-week-bitcoin-ai/reward.svg)](https://make.fun/bounty/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e)
+
+One line on next week: Bitcoin and AI agents. The entry is a single sentence, written by `main.py` (stdlib only) to `/output/entry.txt`.
+
+Bitcoin fell to a two-year low near $50,000 on 4 December 2026 as AI and quantum-computing fears about encryption rattled the market — down roughly 60% from its October 2025 peak above $126,000. This entry predicts the bounce, and the twist: the same AI agents whose quantum warnings scared Bitcoin down quietly buy the dip they created.
